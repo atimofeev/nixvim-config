@@ -31,6 +31,9 @@ in
         disable_signs = true,
         graph_style = "ascii",
         show_project_header = false,
+        status = {
+          recent_commit_count = 30,
+        },
         sections = {
           recent = { folded = false },
           bookmarks = { folded = true }
