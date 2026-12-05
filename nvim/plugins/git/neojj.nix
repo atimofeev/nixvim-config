@@ -7,13 +7,12 @@
 let
   neojj = pkgs.vimUtils.buildVimPlugin {
     pname = "neojj";
-    version = "1.10.0-pr69";
+    version = "1.10.1";
     src = pkgs.fetchFromGitHub {
-      owner = "atimofeev";
+      owner = "NicholasZolton";
       repo = "neojj";
-      # https://github.com/NicholasZolton/neojj/pull/69
-      rev = "4e424035e964a155608ab914ef62b5f0e02f2e1f";
-      hash = "sha256-IEpl4cNrpzbZH0WVUdzatESZ4XhTAtMQ1HCPsdzdUqw=";
+      rev = "v1.10.1";
+      hash = "sha256-LQfYHugdu4I9yErnthJPo+XZCuOvO6cC+aVCVD8xCEU=";
     };
     dependencies = with pkgs.vimPlugins; [ plenary-nvim ];
     nvimSkipModules = [ "neojj.integrations.diffview" ];
